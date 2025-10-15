@@ -1,0 +1,14 @@
+[
+  {
+    "username": "tomsmith",
+    "password": "SuperSecretPassword!",
+    "expectedUrl": "/secure",
+    "expectedMessage": "You logged into a secure area!"
+  },
+  {
+    "username": "wrongUser",
+    "password": "wrongPass",
+    "expectedUrl": "/login",
+    "expectedMessage": "Your username is invalid!"
+  }
+]

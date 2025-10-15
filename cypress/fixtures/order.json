@@ -1,0 +1,22 @@
+{
+  "orderId": "ORD12345",
+  "customer": {
+    "firstName": "John",
+    "lastName": "Smith",
+    "email": "john.smith@example.com",
+    "address": {
+      "street": "123 Main St",
+      "city": "London",
+      "postcode": "W1A 1AA",
+      "country": "UK"
+    }
+  },
+  "items": [
+    { "id": 1, "name": "Laptop", "quantity": 1, "price": 1200 },
+    { "id": 2, "name": "Mouse", "quantity": 2, "price": 25 }
+  ],
+  "payment": {
+    "method": "Credit Card",
+    "status": "Paid"
+  }
+}

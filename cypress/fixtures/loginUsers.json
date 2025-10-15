@@ -1,0 +1,17 @@
+[
+    {
+        "usertype": "Admin",
+        "username": "tomsmith",
+        "password": "SuperSecretPassword!"
+    },
+    {
+        "usertype": "Regular",
+        "username": "tomsmith",
+        "password": "SuperSecretPassword!"
+    },
+    {
+        "usertype": "Locked",
+        "username": "lockeduser",
+        "password": "SuperSecretPassword!"
+    }
+]
